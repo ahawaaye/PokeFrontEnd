@@ -16,9 +16,7 @@ export default function PokemonList() {
 
   const toggleFavorite = (name) => {
     setFavorites((prev) =>
-      prev.includes(name)
-        ? prev.filter((f) => f !== name)
-        : [...prev, name]
+      prev.includes(name) ? prev.filter((f) => f !== name) : [...prev, name],
     );
   };
 
@@ -26,8 +24,8 @@ export default function PokemonList() {
     <div
       style={{
         display: "grid",
-        gridTemplateColumns: "repeat(auto-fill, minmax(150px, 1fr))",
-        gap: "15px",
+        gridTemplateColumns: "repeat(auto-fill, minmax(180px, 1fr))",
+        gap: "20px",
         padding: "20px",
       }}
     >
