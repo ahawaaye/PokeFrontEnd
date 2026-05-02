@@ -3,7 +3,7 @@ import { getPokemonList } from "../services/api";
 import PokemonList from "../components/PokemonList";
 import SearchBar from "../components/SearchBar";
 
-export default function DashBoard() {
+export default function Dashboard() {
     const [pokemon, setPokemon] = useState([]);
     const [filtered, setFiltered] = useState([]);
 
@@ -27,7 +27,7 @@ export default function DashBoard() {
         <div>
             <h1>Pokemon Dashboard</h1>
             <SearchBar onSearch={handleSearch} />
-            <PokemonList pokemon={filtered} />
+            <PokemonList list={filtered} />
         </div>
     );
 }
